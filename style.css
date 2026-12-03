@@ -1,0 +1,700 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f7fc;
+    color: #202b45;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #ffffff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 28px 20px;
+    border-right: 1px solid #e9edf5;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 45px;
+}
+
+.logo-icon {
+    background: #6558e8;
+    color: white;
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo h2 {
+    font-size: 20px;
+}
+
+.logo small {
+    color: #8992a5;
+    font-size: 11px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #727e94;
+    padding: 14px;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+nav a:hover,
+nav a.active {
+    background: #eeedff;
+    color: #6558e8;
+    font-weight: 600;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    color: #6558e8;
+    font-size: 13px;
+}
+
+.sidebar-bottom small {
+    color: #929bad;
+}
+
+/* Main Content */
+
+.main-content {
+    margin-left: 250px;
+    padding: 30px 45px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header h2 {
+    font-size: 24px;
+}
+
+.header p,
+.section-heading p {
+    color: #929bad;
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    background: #e8e5ff;
+    color: #6558e8;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* Welcome Section */
+
+.welcome {
+    background: linear-gradient(110deg, #5145c9, #8276f2);
+    color: white;
+    padding: 38px;
+    border-radius: 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+    min-height: 235px;
+}
+
+.welcome-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+    color: #dcd9ff;
+}
+
+.welcome h1 {
+    font-size: 30px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    font-size: 13px;
+    color: #e5e3ff;
+}
+
+.welcome-icon {
+    font-size: 75px;
+    padding: 20px;
+}
+
+.primary-btn {
+    display: inline-block;
+    border: none;
+    background: #6558e8;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 20px;
+}
+
+.welcome .primary-btn {
+    background: white;
+    color: #5c50d6;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+    opacity: 0.85;
+}
+
+/* Statistics */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.stat-card,
+.content-card {
+    background: white;
+    border: 1px solid #edf0f6;
+    border-radius: 13px;
+    padding: 23px;
+}
+
+.stat-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.blue { background: #e6f0ff; }
+.purple { background: #f0eaff; }
+.green { background: #e3f8ed; }
+
+.stat-card p {
+    color: #8590a4;
+    font-size: 13px;
+}
+
+.stat-card h2 {
+    margin: 10px 0;
+    font-size: 25px;
+}
+
+.stat-card small {
+    color: #a2aaba;
+    font-size: 11px;
+}
+
+/* Content Cards */
+
+.content-card {
+    margin-bottom: 25px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+}
+
+.step-tag {
+    background: #eeedff;
+    color: #6558e8;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+label {
+    display: block;
+    margin: 17px 0 9px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e2e6ef;
+    border-radius: 8px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #6558e8;
+}
+
+textarea {
+    height: 125px;
+    resize: vertical;
+}
+
+.secondary-btn {
+    background: #eeedff;
+    color: #6558e8;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 16px;
+}
+
+/* Upload Area */
+
+.upload-area {
+    border: 2px dashed #c9c6f5;
+    background: #fafaff;
+    text-align: center;
+    padding: 35px 15px;
+    border-radius: 12px;
+}
+
+.upload-icon {
+    width: 55px;
+    height: 55px;
+    background: #eeedff;
+    color: #6558e8;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 30px;
+    margin: auto auto 15px;
+}
+
+.upload-area h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.upload-area p,
+.upload-area small {
+    color: #939db0;
+    font-size: 12px;
+}
+
+.upload-area small {
+    display: block;
+    margin-top: 15px;
+}
+
+.upload-area.dragover {
+    background: #eeedff;
+    border-color: #6558e8;
+}
+
+.analyze-btn {
+    width: 100%;
+    margin-top: 22px;
+}
+
+#file-list {
+    margin-top: 15px;
+}
+
+.file-item {
+    padding: 12px;
+    background: #f7f7fc;
+    border-radius: 7px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+/* Results Table */
+
+.results-info {
+    font-size: 13px;
+    color: #7d879b;
+    margin-bottom: 17px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    min-width: 480px;
+}
+
+th {
+    background: #f7f7fc;
+    color: #778197;
+    font-size: 12px;
+    padding: 15px;
+}
+
+td {
+    padding: 16px 15px;
+    border-bottom: 1px solid #edf0f6;
+    font-size: 13px;
+}
+
+.score {
+    color: #249b65;
+    font-weight: bold;
+}
+
+.status {
+    color: #6558e8;
+    background: #eeedff;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+}
+
+.empty {
+    text-align: center;
+    color: #929bad;
+}
+
+.disclaimer {
+    font-size: 11px;
+    color: #929bad;
+    margin-top: 18px;
+}
+
+footer {
+    text-align: center;
+    color: #a0a8b7;
+    font-size: 12px;
+    padding: 25px 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .sidebar {
+        width: 190px;
+    }
+
+    .main-content {
+        margin-left: 190px;
+        padding: 25px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar-bottom {
+        display: none;
+    }
+
+    nav {
+        gap: 4px;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 18px;
+    }
+
+    .welcome {
+        padding: 25px;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+    }
+
+    .welcome-icon {
+        display: none;
+    }
+
+    .header h2 {
+        font-size: 20px;
+    }
+}
+
+/* =================================
+   CORPORATE PROFESSIONAL THEME
+   Resume Screening & Job Matching
+================================= */
+
+/* Main Background */
+
+body {
+    background: #F3F5F7;
+    color: #344054;
+}
+
+/* Sidebar */
+
+.sidebar {
+    background: #FFFFFF;
+    border-right: 1px solid #E0E5EB;
+}
+
+.logo-icon {
+    background: #18324B;
+    color: #FFFFFF;
+}
+
+.logo h2 {
+    color: #18324B;
+}
+
+nav a {
+    color: #536273;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: #E5F2F0;
+    color: #287C7A;
+}
+
+.sidebar-bottom {
+    color: #287C7A;
+}
+
+/* Header */
+
+.header h2 {
+    color: #18324B;
+}
+
+.header p {
+    color: #667085;
+}
+
+.avatar {
+    background: #E5F2F0;
+    color: #287C7A;
+}
+
+/* Welcome Banner */
+
+.welcome {
+    background: linear-gradient(
+        120deg,
+        #18324B,
+        #294D68
+    );
+    color: #FFFFFF;
+    border-radius: 12px;
+}
+
+.welcome-label {
+    color: #B8DAD6;
+}
+
+.welcome p {
+    color: #E2EAF0;
+}
+
+.welcome .primary-btn {
+    background: #FFFFFF;
+    color: #18324B;
+}
+
+/* Primary Buttons */
+
+.primary-btn {
+    background: #287C7A;
+    color: #FFFFFF;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: #1D6260;
+}
+
+/* Statistics Cards */
+
+.stat-card,
+.content-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E7ED;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(24, 50, 75, 0.04);
+}
+
+.stat-card h2 {
+    color: #18324B;
+}
+
+.stat-icon.blue {
+    background: #E8EFF5;
+}
+
+.stat-icon.purple {
+    background: #E5F2F0;
+}
+
+.stat-icon.green {
+    background: #E5F2F0;
+}
+
+/* Section Headings */
+
+.section-heading h2 {
+    color: #18324B;
+}
+
+.section-heading p {
+    color: #667085;
+}
+
+.step-tag {
+    background: #E5F2F0;
+    color: #287C7A;
+}
+
+/* Input Fields */
+
+input[type="text"],
+textarea {
+    border: 1px solid #D0D7E0;
+    background: #FFFFFF;
+    color: #344054;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #287C7A;
+    box-shadow: 0 0 0 2px rgba(40, 124, 122, 0.10);
+}
+
+/* Secondary Buttons */
+
+.secondary-btn {
+    background: #E5F2F0;
+    color: #287C7A;
+}
+
+.secondary-btn:hover {
+    background: #D4EAE6;
+    opacity: 1;
+}
+
+/* Upload Section */
+
+.upload-area {
+    background: #F8FAFB;
+    border-color: #9CBFBB;
+}
+
+.upload-area.dragover {
+    background: #E5F2F0;
+    border-color: #287C7A;
+}
+
+.upload-icon {
+    background: #E5F2F0;
+    color: #287C7A;
+}
+
+/* Uploaded Files */
+
+.file-item {
+    background: #F3F5F7;
+}
+
+/* Results Table */
+
+th {
+    background: #EDF1F5;
+    color: #344054;
+}
+
+td {
+    color: #475467;
+    border-bottom: 1px solid #E5E9EF;
+}
+
+.score {
+    color: #287C7A;
+}
+
+.status {
+    color: #287C7A;
+    background: #E5F2F0;
+}
+
+/* Footer */
+
+footer {
+    color: #7A8795;
+}
+

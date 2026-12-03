@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Screening & Job Matching</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">R</span>
+            <div>
+                <h2>ResumeAI</h2>
+                <small>Smart Recruitment</small>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#" class="active">▦ Dashboard</a>
+            <a href="#job-section">▤ Job Description</a>
+            <a href="#upload-section">⇧ Upload Resumes</a>
+            <a href="#results-section">▥ Screening Results</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>AI Powered Recruitment</p>
+            <small>Resume Screening System</small>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <h2>Dashboard</h2>
+                <p>Welcome! Manage your recruitment process.</p>
+            </div>
+            <div class="profile">
+                <div class="avatar">A</div>
+                <span>Admin</span>
+            </div>
+        </header>
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <div>
+                <p class="welcome-label">AI RESUME SCREENING SYSTEM</p>
+                <h1>Find the Right Talent,<br>Faster and Smarter.</h1>
+                <p>Upload resumes, analyze skills and discover the best job matches.</p>
+                <a href="#upload-section" class="primary-btn">Start Screening →</a>
+            </div>
+            <div class="welcome-icon">👩‍💻</div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+            <div class="stat-card">
+                <div class="stat-icon blue">📄</div>
+                <p>Total Resumes</p>
+                <h2 id="total-resumes">0</h2>
+                <small>Uploaded resumes</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">👥</div>
+                <p>Candidates Screened</p>
+                <h2 id="total-screened">0</h2>
+                <small>Processed candidates</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <p>Job Description</p>
+                <h2 id="job-status">Pending</h2>
+                <small>Current job details</small>
+            </div>
+        </section>
+
+        <!-- Job Description -->
+        <section class="content-card" id="job-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Job Description</h2>
+                    <p>Enter the job requirements for candidate matching.</p>
+                </div>
+                <span class="step-tag">STEP 01</span>
+            </div>
+
+            <label for="job-title">Job Title</label>
+            <input type="text" id="job-title"
+                placeholder="Example: Machine Learning Engineer">
+
+            <label for="job-description">Job Description</label>
+            <textarea id="job-description"
+                placeholder="Enter job responsibilities, required skills, qualifications and experience..."></textarea>
+
+            <button class="secondary-btn" id="save-job">
+                Save Job Description
+            </button>
+        </section>
+
+        <!-- Resume Upload -->
+        <section class="content-card" id="upload-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Upload Resumes</h2>
+                    <p>Upload multiple PDF resumes for screening.</p>
+                </div>
+                <span class="step-tag">STEP 02</span>
+            </div>
+
+            <div class="upload-area" id="upload-area">
+                <div class="upload-icon">⇧</div>
+                <h3>Drag & Drop Your Resumes Here</h3>
+                <p>or click below to browse files</p>
+
+                <input type="file" id="resume-input"
+                    accept=".pdf" multiple hidden>
+
+                <button class="secondary-btn" id="browse-btn">
+                    Browse Files
+                </button>
+
+                <small>Supported format: PDF</small>
+            </div>
+
+            <div id="file-list"></div>
+
+            <button class="primary-btn analyze-btn" id="analyze-btn">
+                Analyze Resumes →
+            </button>
+        </section>
+
+        <!-- Results -->
+        <section class="content-card" id="results-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Screening Results</h2>
+                    <p>View candidate ranking and matching scores.</p>
+                </div>
+                <span class="step-tag">STEP 03</span>
+            </div>
+
+            <div class="results-info" id="results-info">
+                Your screening results will appear here.
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Resume</th>
+                            <th>Match Score</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="results-body">
+                        <tr>
+                            <td colspan="4" class="empty">
+                                No screening results available.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="disclaimer">
+                Note: Similarity scores are only an initial screening aid.
+                Final candidate selection requires human review.
+            </p>
+        </section>
+
+        <footer>
+            © 2026 ResumeAI | Resume Screening & Job Matching
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
